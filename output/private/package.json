@@ -1,0 +1,24 @@
+{
+  "name": "dashscope-image-generation-field",
+  "version": "1.0.0",
+  "description": "通义万相图片生成和编辑字段捷径",
+  "main": "index.js",
+  "scripts": {
+    "start": "block-basekit-cli start:field",
+    "build": "block-basekit-cli build:field",
+    "pack": "block-basekit-cli pack:field",
+    "dev": "block-basekit-cli dev:field"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@lark-opdev/block-basekit-cli": "1.0.5",
+    "@types/node": "^18.0.0"
+  },
+  "dependencies": {
+    "@lark-opdev/block-basekit-server-api": "1.0.6",
+    "axios": "^1.13.2",
+    "openai": "^6.10.0",
+    "form-data": "^4.0.0"
+  }
+}
